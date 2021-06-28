@@ -12,6 +12,9 @@ Node specific attributes
 List power status of nodes
 `cm power status -t system`
 
+Show images available for nodes
+`cimage --show-images`
+`cimage --set --tmpfs [image name] [kernel release] "[nodes]"`
 
 
 
