@@ -22,5 +22,9 @@ Set ice compute tmpfs mode
 CM node set root FS with NFS compute (non ice)
 `cm node set --rootfs nfs -n n0`
 
+# PDSH
+`pdsh -g su-leader uptime`
+`pdcp -w node[1-24] filename /dir`
+
 
 
