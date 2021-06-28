@@ -24,6 +24,9 @@ CM node set root FS with NFS compute (non ice)
 
 # PDSH
 `pdsh -g su-leader uptime`
+
+`pdsh -g compute,su-leader dmidecode -s system-product-name |dshbak -c`
+
 `pdcp -w node[1-24] filename /dir`
 
 
