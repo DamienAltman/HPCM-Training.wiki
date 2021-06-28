@@ -12,9 +12,15 @@ Node specific attributes
 List power status of nodes
 `cm power status -t system`
 
-Show images available for nodes
+Set non-ice compute tmpfs root mode
+`cm node set --rootfs tmpfs -n "n*"`
+
+Set ice compute tmpfs mode
 `cimage --show-images`
 `cimage --set --tmpfs [image name] [kernel release] "[nodes]"`
+
+CM node set root FS with NFS compute (non ice)
+`cm node set --rootfs nfs -n n0`
 
 
 
